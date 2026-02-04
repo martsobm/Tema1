@@ -1,5 +1,5 @@
 ---
-title: "Tema 1 — Introducción al Tratamiento de Datos (ejemplos con R base)"
+title: " Tema 1 — Introducción al Tratamiento de Datos (ejemplos con R base)"
 subtitle: "Tratamiento de Datos · Grado en Ciencia de Datos (UV)"
 author: "Marcelino Martínez"
 date:  "`r Sys.Date()`"
